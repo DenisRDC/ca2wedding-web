@@ -1,0 +1,392 @@
+/*GENERAL SETTINGS*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    color: #4A3638;
+    background-color: #F7EEEE;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/*HEADER*/
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #E7C6C8;
+    padding: 12px 15%;
+    z-index: 1000;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.company-name {
+    font-size: 20px;
+}
+
+/*NAVIGATION*/
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navigation a {
+    font-size: 18px;
+}
+
+.navigation a:hover, .navigation .active {
+    color: #4A3638;
+    text-decoration: underline;
+}
+
+/*MAIN CONTENT*/
+main {
+    padding-top: 60px;
+}
+
+/*HERO IMAGE*/
+.hero {
+    width: 100%;
+    height: 600px;
+    position: relative;
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/*HERO BANNER*/
+.hero-banner {
+    position: absolute;
+    left: 15%;
+    bottom: 10%;
+    background-color: #B98285;
+    color: #FFFFFF;
+    padding: 20px 35px;
+    text-align: left;
+}
+
+.hero-banner h1 {
+    font-size: 42px;
+    font-weight: normal;
+}
+
+.hero-banner p {
+    font-size: 32px;
+    font-style: italic;
+}
+
+/*INTRODUCTION*/
+.contact-intro {
+    width: 80%;
+    margin: 35px auto 25px;
+    text-align: center;
+}
+
+.contact-intro p {
+    margin-bottom: 16px;
+    font-size: 17px;
+}
+
+.intro-text {
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.contact-intro a {
+    color:#4A3638;
+}
+
+/*CONTACT FORM*/
+.contact-form-section {
+    width: 70%;
+    margin: 25px auto 50px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.form-row {
+    display: flex;
+    gap: 25px;
+}
+
+.form-row .form-group {
+    width: 50%;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group label {
+    font-size: 16px;
+}
+
+.required-star {
+    color: #4A3638;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    font-family: inherit;
+    font-size: 15px;
+    color: #B98285;
+    background-color: #FFFFFF;
+    border: 1px solid #E7C6C8;
+    border-radius: 4px;
+}
+
+textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+textarea::placeholder {
+    color: #B98285;
+    opacity: 1;
+}
+
+/*SUBMIT BUTTON*/
+.submit-button {
+    padding: 13px 35px;
+    margin-top: 15px;
+    background-color: #B98285;
+    color:#FFFFFF;
+    border: none;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: #4A3638;
+}
+
+/*VALIDATION*/
+/*General error message*/
+.form-error {
+    color: #FF0000;
+    background-color:#FFF1F1;
+    border: 1px solid #FF0000;
+    border-radius: 5px;
+    padding: 14px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+/*Successful submittion message*/
+.form-success{
+	color:#4A3638;
+	background-color: #E7C6C8;
+    border: 1px solid #B98285;
+    border-radius: 5px;
+    padding: 14px;
+    margin-bottom: 20px;
+}
+
+/*Hide messages*/
+.form-error[hidden],.form-success[hidden] {
+    display: none;
+}
+
+/*Individual field errors*/
+.field-error {
+    color: #FF0000;
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+.field-error:empty {
+    display: none;
+}
+
+/*FOOTER*/
+.site-footer {
+    min-height: 65px;
+    background-color: #E7C6C8;
+}
+
+/*RESPONSIVE DESIGN*/
+/*Screens>=768px and <=1024px*/
+@media (min-width: 769px) and (max-width: 1024px){
+    .header-container{
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .company-name {
+        font-size: 19px;
+    }
+
+    .navigation {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navigation a {
+        font-size: 13px;
+    }
+
+    main {
+        padding-top: 125px;
+    }
+
+    .hero {
+        height: 400px;
+        min-height: 0;
+    }
+
+    .hero-banner {
+        left: 6%;
+        bottom: 12%;
+        padding: 15px 20px;
+    }
+
+    .hero-banner h1 {
+        font-size: 29px;
+    }
+
+    .hero-banner p {
+        font-size: 24px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .contact-intro p {
+        font-size: 15px;
+    }
+}
+
+/*Responsive layout screen Screens<=768px*/
+@media (max-width: 768px) {
+    /*Logo and company name on 1st line*/
+    .header-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .logo {
+        width: 35px;
+        height: 35px;
+    }
+
+    /*Navigation underneath Logo and company name*/
+    .navigation {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .navigation a {
+        font-size: 20px;
+    }
+
+    .company-name {
+        font-size: 20px;
+    }
+
+    #contact-form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        margin: 0;
+    }
+    
+    /*form fields one under another*/
+    .form-row {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin: 0;
+    }
+
+    .form-row .form-group {
+        width: 100%;
+    }
+
+    .form-group label {
+        margin: 0;
+    }
+
+    input, select, textarea {
+        margin: 0;
+    }
+
+    .contact-form-section {
+        width: 90%;
+    }
+
+    .contact-intro {
+        width: 90%;
+    }
+
+    .hero-banner {
+        left: 5%;
+        bottom: 5%;
+        padding: 10px 15px;
+    }
+
+    .hero-banner h1 {
+        font-size: 25px;
+    }
+    
+    .hero-banner p {
+        font-size: 20px;
+    }
+
+    .submit-button {
+        width: 100%;
+        align-self: stretch;
+    }
+}
